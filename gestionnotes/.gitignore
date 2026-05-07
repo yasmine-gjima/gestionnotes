@@ -1,0 +1,8 @@
+# Racine monorepo — complète les .gitignore des sous-projets si besoin
+backend/.env
+backend/vendor/
+backend/node_modules/
+frontend/node_modules/
+frontend/dist/
+*.log
+.DS_Store
